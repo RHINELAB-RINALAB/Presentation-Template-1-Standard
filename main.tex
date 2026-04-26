@@ -1,0 +1,131 @@
+% !TEX program = xelatex
+\documentclass[
+10pt,
+aspectratio=169,
+]{beamer}
+
+\setbeamercovered{transparent=10}
+
+\usepackage{natbib}
+\bibliographystyle{unsrtnat}
+
+\usetheme[
+%  showheader,
+%  red,
+  purple,
+%  gray,
+%  graytitle,
+  colorblocks,
+%  noframetitlerule,
+]{Verona}
+
+% ===== Fonts (XeLaTeX-native) =====
+\usepackage{fontspec}
+\usefonttheme{professionalfonts}
+\def\mathfamilydefault{\rmdefault}
+
+% ===== Graphics / layout =====
+\usepackage{tikz}
+\usetikzlibrary{fadings}
+
+% ===== Maths =====
+\usepackage{amsmath,amssymb,amsfonts,amsthm}
+\usepackage{bm}
+\usepackage{hyperref}
+
+% ===== Tables =====
+\usepackage{booktabs}
+\usepackage{multirow}
+% ===== Stuffs =====
+\usepackage{enumitem} 
+\usepackage{csquotes}
+\usepackage{subcaption}
+
+% ===== Code & figures =====
+\usepackage{listings}
+\usepackage{caption}
+% \usepackage{subcaption} % if needed
+
+% ===== TOC formatting =====
+%\setbeamertemplate{section in toc}{%
+%  \hspace*{1em}\inserttocsectionnumber.~\inserttocsection\par
+%}
+%\setbeamertemplate{subsection in toc}{%
+%  \hspace*{2em}\inserttocsectionnumber.\inserttocsubsectionnumber.~\inserttocsubsection\par
+%}
+\setbeamerfont{subsection in toc}{size=\small}
+
+%\AtBeginSection[]{%
+%	\begin{frame}%
+%		\textbf{\tableofcontents[currentsection]} %
+%	\end{frame}%
+%}
+%
+%\AtBeginSubsection[]{%
+%	\begin{frame}%
+%		\textbf{\tableofcontents[currentsection, currentsubsection]} %
+%	\end{frame}%
+%}
+
+\title{Presentation Template}
+\subtitle{For the blind}
+\author[Fujimiya Amane et al.]{Fujimiya Amane, Core Management Section}
+\mail{fujimiyaamane@outlook.com}
+\institute[RHINELAB-RINALAB]{RHINELAB-RINALAB Theoretical Research Laboratory}
+\date{\today}
+\titlegraphic[width=4cm]{logo2.png}{}
+
+
+
+
+\begin{document}
+
+\maketitle
+
+%%% define code
+\defverbatim[colored]\lstI{
+	\begin{lstlisting}[language=C++,basicstyle=\ttfamily,keywordstyle=\color{red}]
+	int main() {
+	// Define variables at the beginning
+	// of the block, as in C:
+	CStash intStash, stringStash;
+	int i;
+	char* cp;
+	ifstream in;
+	string line;
+	[...]
+	\end{lstlisting}
+}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% ----------- FRAME ------------
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\section{Introduction}
+%\begin{frame}[c]{Blocks}
+%	
+%The blocks are shown below
+%\begin{block}{Regular Block}
+%	Content of a regular block
+%\end{block}
+%
+%\begin{exampleblock}{Example Block}
+%	Content of an example block
+%\end{exampleblock}
+%
+%\begin{alertblock}{Alert block}
+%	Content of an alert block
+%\end{alertblock}
+%
+%\end{frame}	
+\begin{frame}[c]{Introduction}
+	This is as well as it can possibly get, so that you can manage to copulate a slide presentation into this one. Everything is kinda supported. It come with the suite of classical or normal package, so it would be fine per my deviation thereof. 
+\end{frame}
+
+
+\begin{frame}[allowframebreaks]{References}
+\bibliography{References}
+\end{frame}
+
+\end{document}
+
+
